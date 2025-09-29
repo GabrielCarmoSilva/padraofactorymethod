@@ -23,7 +23,7 @@ padraofactorymethod/
 ```
 
 ---
-📦 Tecnologias / Ferramentas
+## 📦 Tecnologias / Ferramentas
 
 Foi instalada a última versão do IntelliJ (disponível no [site da JetBrains](https://www.jetbrains.com/pt-br/idea/download/?section=windows)) e criado um novo projeto Java usando o Maven para esta atividade. 
 
